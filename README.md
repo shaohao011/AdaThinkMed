@@ -1,10 +1,13 @@
-# AdaThink-Med: Medical Adaptive Thinking with Uncertainty-Guided Length Calibration
+<h1 align="center">AdaThink-Med</h1>
+<p align="center">Medical Adaptive Thinking with Uncertainty-Guided Length Calibration<br>Official implementation · ICML 2026</p>
 
-This repository contains the official implementation of our paper:  
-**AdaThink-Med: Medical Adaptive Thinking with Uncertainty-Guided Length Calibration**  
-The first end-to-end framework designed to enhance adaptive thinking ability in medical reasoning models with **uncertainty-guided length calibration**.
+
+> AdaThink-Med enhances adaptive thinking in medical reasoning models through uncertainty-guided length calibration.
+>
 
 Paper: [OpenReview](https://openreview.net/pdf?id=zlJehQJATy) | [arXiv](https://arxiv.org/abs/2509.24560)
+
+[Introduction](#-introduction) · [Main Results](#-main-results) · [Setup](#setup)
 
 ---
 
